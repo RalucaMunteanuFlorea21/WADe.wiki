@@ -1,6 +1,6 @@
 # System Architecture 
 Tags: project, infoiasi, wade, web 
-HealthScope follows a service-oriented web architecture. 
+- HealthScope follows a service-oriented web architecture. 
 ## Components 
 ### Frontend 
 - Angular Single Page Application (SPA) 
