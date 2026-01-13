@@ -13,4 +13,9 @@ This page lists all required deliverables for the WADe project.
 ## 4. Scholarly HTML Technical Report (10+ A4 pages) 
 - File: `docs/report/index.html` 
 - Wiki page: [Scholarly Report](Scholarly-Report) 
-## 5. User Guide + Video Demo - File: 
+## 5. User Guide + Video Demo 
+- File: `docs/user-guide/index.html` 
+- Video: 5–7 minute demo (to be added) 
+## 6. Deployment 
+- Frontend: GitHub Pages 
+- Backend: Vercel
